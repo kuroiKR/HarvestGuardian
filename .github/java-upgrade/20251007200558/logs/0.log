@@ -1,0 +1,33 @@
+2025-10-07T20:05:58.647Z [INFO] ----------------------invoke list_jdks----------------------
+2025-10-07T20:05:58.647Z [INFO] [Tool.invoke]({name: list_jdks, input: {
+  "version": "21",
+  "projectPath": "c:\\kuro\\OOP\\Harvest Guardian"
+}}).
+2025-10-07T20:05:58.648Z [INFO] [Task.start](): Starting task toolCall
+2025-10-07T20:05:58.649Z [INFO] [Task.start](): Started task toolCall
+2025-10-07T20:05:58.649Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-10-07T20:06:39.580Z [INFO] Copilot user info:{
+  "access_type_sku": "free_limited_copilot",
+  "analytics_tracking_id": "a7a7c08d51d3f593e2d903a3b90ba06e",
+  "assigned_date": "2025-09-25T17:12:58+07:00",
+  "can_signup_for_limited": false,
+  "chat_enabled": true,
+  "copilot_plan": "individual",
+  "organization_login_list": [],
+  "organization_list": [],
+  "limited_user_quotas": {
+    "chat": 110,
+    "completions": 3989
+  },
+  "limited_user_subscribed_day": 25,
+  "limited_user_reset_date": "2025-10-25",
+  "monthly_quotas": {
+    "chat": 500,
+    "completions": 4000
+  }
+}
+2025-10-07T20:06:39.582Z [WARN] "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.
+2025-10-07T20:06:39.583Z [ERROR] [Tool.invoke] error occurs when invoking tool list_jdks: UserError: "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.. Please upgrade your GitHub Copilot plan to use this feature or upgrading this project using other tools you prefer..
+2025-10-07T20:06:39.585Z [INFO] [Task.complete](): Completing task toolCall
+2025-10-07T20:06:39.586Z [INFO] ----------------------invoked list_jdks----------------------
+2025-10-07T20:06:39.590Z [INFO] [Task.complete](): Completed task toolCall
