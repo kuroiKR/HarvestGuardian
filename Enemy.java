@@ -23,7 +23,7 @@ public class Enemy {
     public void draw(Graphics g, JPanel panel, Rectangle plot) {
         int imgW = frames[animFrame].getWidth(panel);
         int imgH = frames[animFrame].getHeight(panel);
-        // scale down to 60% of plot size, keep aspect ratio
+        // scale down to
         float scale = 0.6f;
         float aspect = (imgW > 0 && imgH > 0) ? (float)imgW / imgH : 1f;
         int drawW, drawH;
