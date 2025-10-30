@@ -3,14 +3,14 @@ import java.util.List;
 import java.util.Collections;
 
 public class TruckOrderUtils {
-    // สำหรับเลเวล 1 (3 ผลไม้)
+    // สำหรับเลเวล 1 
     public static void initOrders(List<TruckOrder> truckOrders, Image watermelon, Image grape, Image strawberries) {
         truckOrders.clear();
         truckOrders.add(new TruckOrder(watermelon, 1));
         truckOrders.add(new TruckOrder(grape, 2));
         truckOrders.add(new TruckOrder(strawberries, 3));
     }
-    // สำหรับเลเวล 2 (4 ผลไม้)
+    // สำหรับเลเวล 2 
     public static void initOrders(List<TruckOrder> truckOrders, Image watermelon, Image grape, Image strawberries, Image orange) {
         truckOrders.clear();
         truckOrders.add(new TruckOrder(watermelon, 1));

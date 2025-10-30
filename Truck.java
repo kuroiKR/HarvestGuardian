@@ -42,7 +42,7 @@ public class Truck {
                     if (x > offscreenX) {
                         moving = false;
                         if (panel instanceof GamePanel) {
-                            // ((GamePanel)panel).onTruckLeftScreen(); // ไม่มี method นี้ใน GamePanel
+                           ((GamePanel)panel).onTruckLeftScreen();
                         }
                         leaving = false;
                         x = offscreenX;

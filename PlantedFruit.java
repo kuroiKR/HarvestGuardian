@@ -20,7 +20,7 @@ public class PlantedFruit {
         this.scale = 0.2f;
     }
     public void startGrowing(GamePanel panel) {
-        int totalTicks = 300;
+        int totalTicks = 10;
         final float minScale = 0.2f;
         final float maxScale = 0.6f;
         growTimer = new javax.swing.Timer(100, new ActionListener() {
@@ -41,7 +41,7 @@ public class PlantedFruit {
                         if (hasEnemy) {
                             destroyScheduled = true;
                             destroyTimer = new javax.swing.Timer(3000, ev -> {
-                                // เช็คอีกครั้งว่า enemy ยังอยู่ plot นี้ไหม
+                                // เช็ค enemy อยู่ plot 
                                 boolean stillHasEnemy = panel.getEnemies().stream().anyMatch(e2 -> e2.getPlotIndex() == idx);
                                 List<PlantedFruit> pfList = panel.getPlantedFruits();
                                 if (stillHasEnemy && pfList.contains(PlantedFruit.this) && scale >= maxScale) {

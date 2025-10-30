@@ -116,7 +116,7 @@ public class GamePanel extends JPanel {
             }
         });
         truckMoveTimer.start();
-    truckAnimationTimer = new javax.swing.Timer(200, e -> {
+        truckAnimationTimer = new javax.swing.Timer(200, e -> {
             truckAnimFrame = (truckAnimFrame + 1) % 2;
             repaint();
         });
@@ -367,7 +367,7 @@ public class GamePanel extends JPanel {
                 truckOffscreenX = getWidth();
                 if (ordersCompleted == 2) spawnEnemies();
                 // ก่อนอัปเกรดไปเลเวล 2 ให้แสดง wheat popup
-                if (ordersCompleted == 5) {
+                if (ordersCompleted == 5) { //
                     showWheatPopup = true;
                     wheatPopupStart = System.currentTimeMillis();
                     repaint();
